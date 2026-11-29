@@ -1414,3 +1414,59 @@ body.light-theme .footer {
     }
 
 }
+
+
+/* MOBILE HOME IMAGE FIX */
+@media (max-width: 768px) {
+
+    .home-image {
+        width: 100%;
+        margin-top: 30px;
+        padding: 20px 10px;
+    }
+
+    .image-circle {
+        width: 65vw;
+        max-width: 280px;
+    }
+
+    .floating-card {
+        padding: 0.8rem 1rem;
+        font-size: 1rem;
+        border-radius: 10px;
+        z-index: 2;
+    }
+
+    .floating-card i {
+        font-size: 1.4rem;
+    }
+
+    .floating-card span {
+        font-size: 9px;
+    }
+
+    .card-one {
+        top: 0%;
+        left: -3%;
+    }
+
+    .card-two {
+        top: 0%;
+        right: -3%;
+    }
+
+    .card-three {
+        top: 50%;
+        left: 50%;
+    }
+
+    .card-four {
+        bottom: 0%;
+        left: -3%;
+    }
+
+    .card-five {
+        bottom: 0%;
+        right: -3%;
+    }
+}
